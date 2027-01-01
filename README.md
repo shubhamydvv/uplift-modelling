@@ -3,7 +3,9 @@
 Most marketing targets people who are likely to buy. But some would buy anyway, so the ad is wasted
 on them. This project finds people who buy **because of** the ad, using 14 million real records.
 
-**Python, XGBoost, DuckDB, causal inference, Streamlit, pytest**
+**Python, XGBoost, DuckDB, causal inference, Streamlit, React, TypeScript, pytest**
+
+![Web app: the most profitable share of people to show an ad to](docs/web.jpg)
 
 ![Campaign planner: the most profitable share of people to target](docs/dashboard.jpg)
 
@@ -68,6 +70,25 @@ python -m venv .venv
 ```
 
 Run the tests with `.venv\Scripts\python -m pytest`.
+
+## Web app
+The same four pages also exist as a fast web app in `web/`, made with React, TypeScript, GSAP and D3. It
+does the campaign sums in the browser. Tests check that the plans and test sizes match Python.
+It has a dark mode, a search box (Ctrl K) and a phone layout, and needs no server.
+
+![Who responds, in the web app: one group gains from the ad and the rest barely change](docs/web-2.jpg)
+
+You need Node 22 or newer.
+
+```powershell
+cd web
+npm ci
+npm test
+npm run dev
+```
+
+`npm run build` makes a plain website in `web/dist`, ready for any static host. After a new analysis, run
+`python export_web.py` to refresh its data.
 
 ## Put it online
 The dashboard also runs without the full data. `online_data/` holds a small copy with only what the

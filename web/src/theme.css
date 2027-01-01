@@ -1,0 +1,17 @@
+/* Uplift: soft lilac grey */
+:root { --bg: #e7e3ec; --card: #f6f4f8; --well: #ebe7f0; --line: #ddd8e3; --faint: #bbb2c5; --muted: #625a6b; --accent: #7a3e9d; --on-accent: #ffffff; }
+:root[data-theme="dark"] { --bg: #121015; --card: #1d1a21; --raised: #2a2630; --well: #27232d; --line: #332e3a; --faint: #665d72; --muted: #aaa2b3; --accent: #c592e6; --on-accent: #0c0e0c; }
+
+/* Score and interval for each method */
+.dots { display: grid; gap: 20px; }
+.dots > div { display: grid; grid-template-columns: 150px 1fr 48px; gap: 16px; align-items: center; }
+.dots > div > span small { display: block; color: var(--muted); }
+.dots > div > div { position: relative; height: 24px; }
+.dots > div:not(.scale) > div::before { content: ""; position: absolute; inset: 11px 0 auto; height: 2px; background: var(--well); }
+.dots .line { position: absolute; top: 10px; height: 4px; border-radius: 4px; background: var(--faint); }
+.dots .dot { position: absolute; top: 4px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; box-shadow: 0 0 0 3px var(--card); }
+.dots .n { text-align: right; }
+.dots .scale { margin-top: -12px; } .dots .scale small { position: absolute; transform: translateX(-50%); color: var(--muted); }
+.saved > button:first-child { display: grid; gap: 2px; text-align: left; padding: 10px 12px; border-radius: 13px; }
+.saved > button:first-child:hover { background: var(--well); }
+@media (max-width: 860px) { .dots > div { grid-template-columns: 96px 1fr 40px; gap: 12px; } }
