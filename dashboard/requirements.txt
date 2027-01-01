@@ -1,0 +1,5 @@
+# Only what the dashboard needs. The online host installs this list.
+numpy==2.4.6
+pandas==3.1.2
+plotly==7.3.0
+streamlit==1.69.0

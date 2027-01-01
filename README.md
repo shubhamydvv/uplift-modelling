@@ -69,6 +69,12 @@ python -m venv .venv
 
 Run the tests with `.venv\Scripts\python -m pytest`.
 
+## Put it online
+The dashboard also runs without the full data. `online_data/` holds a small copy with only what the
+pages show, and it is used when `data/` has not been built. On Streamlit Community Cloud, choose this
+repository, the main file `dashboard/app.py` and Python 3.11. The host installs the short list in
+`dashboard/requirements.txt`. After a new build, refresh the copy with `python export_online.py`.
+
 ## Limits
 - The correction can only fix differences that the 12 features show. Hidden differences could remain.
 - Criteo hides what the features mean, so the model cannot say what kind of person responds.

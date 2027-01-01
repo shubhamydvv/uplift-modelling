@@ -6,7 +6,9 @@ import streamlit as st
 
 from uplift.planning import with_zero
 
-RESULTS = Path(__file__).resolve().parents[1] / "data" / "results.json"
+ROOT = Path(__file__).resolve().parents[1]
+BUILT, ONLINE = (ROOT / folder / "results.json" for folder in ("data", "online_data"))
+RESULTS = BUILT if BUILT.exists() else ONLINE  # the online host only has the small copy
 
 
 @st.cache_data
