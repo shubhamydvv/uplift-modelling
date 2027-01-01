@@ -5,6 +5,8 @@ on them. This project finds people who buy **because of** the ad, using 14 milli
 
 **Python, XGBoost, DuckDB, causal inference, Streamlit, React, TypeScript, pytest**
 
+**[Open the live app](https://shubhamydvv.github.io/uplift-modelling/)**
+
 ![Web app: the most profitable share of people to show an ad to](docs/web.jpg)
 
 ![Campaign planner: the most profitable share of people to target](docs/dashboard.jpg)
@@ -87,7 +89,8 @@ npm test
 npm run dev
 ```
 
-`npm run build` makes a plain website in `web/dist`, ready for any static host. After a new analysis, run
+`npm run build` makes a plain website in `web/dist`, ready for any static host.
+The live app is that folder, on the `gh-pages` branch. After a new analysis, run
 `python export_web.py` to refresh its data.
 
 ## Put it online

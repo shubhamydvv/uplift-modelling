@@ -5,6 +5,8 @@ import { createContext, useContext, useEffect, useLayoutEffect, useRef, useState
 import { calm } from "./hooks";
 
 gsap.registerPlugin(SplitText);
+// Follow the clock, not the frame count: on a slow computer the page must not stay empty.
+gsap.ticker.lagSmoothing(0);
 
 /** Column widths out of 12: desktop, tablet, phone. */
 export const span = (w: number, m = w, s = 12) => ({ "--w": w, "--m": m, "--s": s }) as CSSProperties;
