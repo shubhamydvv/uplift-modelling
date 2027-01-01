@@ -1,9 +1,24 @@
 [theme]
 base = "light"
-primaryColor = "#257de0"
+primaryColor = "#7a3e9d"
 backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f9f9f9"
-textColor = "#191919"
+secondaryBackgroundColor = "#f6f3f8"
+textColor = "#241a2b"
+borderColor = "#e4dde8"
+baseRadius = "6px"
+font = "'Schibsted Grotesk':https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap, 'Segoe UI', sans-serif"
+headingFontSizes = ["2rem", "1.3rem", "1.1rem"]
+headingFontWeights = [650, 600, 600]
+
+[theme.sidebar]
+backgroundColor = "#38204a"
+secondaryBackgroundColor = "#4a2e60"
+textColor = "#f4edf8"
+primaryColor = "#d9b4ee"
+borderColor = "#62437a"
+
+[client]
+toolbarMode = "minimal"
 
 [browser]
 gatherUsageStats = false

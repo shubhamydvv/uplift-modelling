@@ -5,7 +5,17 @@ on them. This project finds people who buy **because of** the ad, using 14 milli
 
 **Python, XGBoost, DuckDB, causal inference, Streamlit, pytest**
 
-![Dashboard showing which people the ad changes, and the most profitable plan](docs/dashboard.jpg)
+![Campaign planner: the most profitable share of people to target](docs/dashboard.jpg)
+
+## What you can do in the dashboard
+| Page | What it answers |
+|---|---|
+| Campaign planner | With my costs and profit, how many people should see the ad? |
+| Who responds | Which groups does the ad really change? |
+| Can we trust it? | Was the experiment fair, and did the complex models win? |
+| Plan a new test | How many people does my next experiment need? |
+
+![Can we trust it: a careless comparison makes the ad look 2.1 times better than it is](docs/trust.jpg)
 
 ## Key findings
 1. **The ad works, but only for a small group.** It adds 8.7 buyers per 10,000 people (95% interval
@@ -43,7 +53,8 @@ that this recovers the truth when the simple comparison does not.
 | `uplift/models.py` | Four ways to rank people |
 | `uplift/evaluate.py` | Measures extra buyers, with intervals |
 | `uplift/analyse.py` | Trains, chooses on validation data, tests on unseen people |
-| `dashboard/app.py` | Shows results, and turns them into profit for your own numbers |
+| `uplift/planning.py` | Turns results into profit, and works out the size of a new test |
+| `dashboard/` | The four pages above |
 
 ## Run it
 You need Python 3.11, about 8 GB of free memory, and a 297 MB download. The analysis takes about 2
